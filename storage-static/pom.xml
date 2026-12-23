@@ -19,7 +19,7 @@
     <packaging>jar</packaging>
 
     <properties>
-        <spring.data.mongodb.version>1.7.0.RELEASE</spring.data.mongodb.version>
+        <spring.data.mongodb.version>4.5.12</spring.data.mongodb.version>
     </properties>
 
 
@@ -50,7 +50,7 @@
 			<!-- XXX should have been added transitively, but fails at Jenkins -->
 			<groupId>org.springframework.data</groupId>
 			<artifactId>spring-data-commons</artifactId>
-			<version>1.10.0.RELEASE</version>
+			<version>3.5.12</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.data</groupId>
